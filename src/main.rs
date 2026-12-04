@@ -8,6 +8,8 @@ use std::{
 use itertools::Itertools;
 
 mod day01;
+mod day02;
+mod day03;
 mod util;
 
 struct Totals {
@@ -50,6 +52,8 @@ fn main() {
                 day01::andrew::part2,
             ],
         ),
+        (2, vec![day02::part1, day02::part2]),
+        (3, vec![day03::part1, day03::part2]),
         // Day List End
     ];
     if args.len() > 1 {
